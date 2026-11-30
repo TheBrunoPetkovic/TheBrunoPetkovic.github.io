@@ -13,7 +13,7 @@
 <header><img src="../icon.png" alt=""><a href="../">Moxu</a></header>
 
 <h1>Privacy Policy</h1>
-<p class="meta">Last updated: 14 November 2026</p>
+<p class="meta">Last updated: 30 November 2026</p>
 
 <p>Moxu is an iPhone app with an AI tutor. You tell it what you want to learn, it finds out what you already know, and it teaches you step by step, with questions and spaced review. This policy explains what data Moxu uses, why, who else handles it, and what you can do about it.</p>
 
@@ -21,7 +21,7 @@
 <h3>The short version</h3>
 <ul>
   <li>You sign in with Apple. We get a random ID from Apple, not your password, and you can hide your email.</li>
-  <li>What you write or dictate in a lesson is sent to Anthropic's Claude to generate the tutor's replies. Anthropic does not use it to train its models.</li>
+  <li>Only after you allow it in the app, what you write or dictate in a lesson is sent to Anthropic's Claude, a third-party AI service, to generate the tutor's replies. Anthropic does not use it to train its models. <a href="#ai">Details</a>.</li>
   <li>Your voice stays on your iPhone. Dictation is turned into text on the device.</li>
   <li>Your sessions and knowledge map are stored on servers in the EU so they sync and lessons can continue.</li>
   <li>Basic usage statistics (which steps of the app people reach) are on by default, never include what you write, and can be turned off in Settings.</li>
@@ -49,14 +49,25 @@
 <p><strong>What we don't collect:</strong> your voice or audio recordings, location, contacts, photos, advertising identifier or browsing history. We do not show ads, sell or rent your data, or track you across other companies' apps and websites. Usage statistics never include what you write or say, your goals, your name or email.</p>
 <p>Please don't put sensitive personal information (for example about your health, or other people's private details) into your answers or materials unless you need to for learning. Everything you enter is processed as described here.</p>
 
-<h2>How the AI tutor works with your data</h2>
-<p>Moxu's tutor runs on <strong>Claude</strong>, made by Anthropic. When you take a lesson, our server sends Anthropic what it needs to write the next reply: your goal, the conversation so far in that session, your answers and confidence, the parts of your knowledge map you are practising, and summaries of materials you added. It does not send your name, email or Apple ID.</p>
-<p>Anthropic processes this only to generate replies for us. Under its commercial terms it does not use this data to train its models, and it keeps it only for a limited time for safety and abuse monitoring. AI replies are generated automatically and can be wrong, so check anything important.</p>
+<h2 id="ai">Sharing your data with a third-party AI service (Anthropic)</h2>
+<p>Moxu's lessons are written by <strong>Claude</strong>, an AI model from <strong>Anthropic</strong>, a third-party company (Anthropic Ireland, Limited for customers in the EU, with Anthropic, PBC in the United States). <strong>Moxu sends nothing to Anthropic until you allow it.</strong> The app asks for your permission, with Allow and Don't Allow, at the end of the introduction and again before the first request that needs the AI if you haven't allowed it yet. Without permission, AI lessons, practice and reviews don't run.</p>
+<p><strong>What is sent, and how it is collected.</strong> When you use a lesson, practice or review, the app sends what you enter to our server (Supabase, EU), and our server forwards only what the AI needs for the next reply:</p>
+<ul>
+  <li>your learning goals;</li>
+  <li>your answers and how sure you are, typed or dictated (dictation is turned into text on your iPhone, so audio is never sent);</li>
+  <li>the conversation so far in that session;</li>
+  <li>materials you add: the text of PDFs and web pages, and summaries of them;</li>
+  <li>ideas from your knowledge map that you choose to practise or review.</li>
+</ul>
+<p>Never sent to Anthropic: your name, email address, Apple ID, voice recordings, purchases or usage statistics.</p>
+<p><strong>What it is used for.</strong> Only to generate the tutor's questions and replies, build your lesson plan and knowledge map, and summarise materials you add. Anthropic processes this data for us as a processor under its Commercial Terms and Data Processing Addendum. Under those terms Anthropic may not train its models on this data, it keeps it only for a limited time for safety and abuse monitoring, and it must protect it with security measures that give the same or equal protection as ours. Transfers to the United States are covered by the EU Standard Contractual Clauses.</p>
+<p><strong>Your choice.</strong> You can withdraw permission at any time in Moxu under Settings, "Share learning data with Anthropic's Claude". From then on nothing more is sent. You can also delete your account and everything in it in Settings. AI replies are generated automatically and can be wrong, so check anything important.</p>
 <p>Moxu does not make decisions about you that have legal or similarly significant effects. The AI only decides what to teach or ask you next.</p>
 
 <h2>Legal bases (GDPR)</h2>
 <ul>
-  <li><strong>Performance of a contract</strong> (Art. 6(1)(b)): your account, lessons, knowledge map, materials, AI processing, Pro subscription and usage limits. Without them we can't provide Moxu.</li>
+  <li><strong>Performance of a contract</strong> (Art. 6(1)(b)): your account, lessons, knowledge map, materials, Pro subscription and usage limits. Without them we can't provide Moxu.</li>
+  <li><strong>Consent</strong> (Art. 6(1)(a)): sending your learning data to Anthropic's Claude, which you allow in the app and can withdraw in Settings at any time.</li>
   <li><strong>Legitimate interests</strong> (Art. 6(1)(f)): usage statistics to improve the app, device checks and limits to prevent abuse and keep costs sustainable, and keeping the records described under “How long we keep data”. You can object at any time, and you can switch off usage statistics in Settings.</li>
   <li><strong>Legal obligations</strong> (Art. 6(1)(c)): where we must keep or share data by law.</li>
 </ul>
